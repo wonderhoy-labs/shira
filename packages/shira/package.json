@@ -44,7 +44,7 @@
 		"@mercuryworkshop/wisp-js": "github:wonderhoy-labs/wisp-js#960fa6b995d3b210d77fd81e99435aa7cf555721",
 		"@types/node": "26.6.6",
 		"typescript": "7.0.2",
-		"vite": "8.3.6",
-		"vitest": "5.0.5"
+		"vite": "8.3.8",
+		"vitest": "5.1.1"
 	}
 }
